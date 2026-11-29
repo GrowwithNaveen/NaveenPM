@@ -1,6 +1,517 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="assets/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="512x512" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" type="image/svg+xml" href="assets/portfolio-mark.svg"><link rel="apple-touch-icon" sizes="180x180" href="assets/portfolio-touch-icon.png">
 <title>Naveen - Home</title><meta name="description" content="AI Product Manager with 7+ years turning complex enterprise workflows into useful AI products across healthcare supply chains, developer platforms, and growth.">
 <meta property="og:title" content="S. Naveen Kumar | Strategic AI Product Manager"><meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bangers&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head>
-<body data-page="home" id="top"><div id="app"></div><script src="data.js"></script><script src="app.js"></script></body></html>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600&amp;family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="portfolio.css"></head>
+<body data-page="home" id="top">
+<div id="app"></div>
+<template id="home-content">
+    <section class="home-hero" aria-labelledby="intro-title">
+      <div class="home-copy home-identity">
+        <p class="eyebrow home-role"><span>AI Product Manager · Product-led growth</span><span class="hero-years">7+ yrs experience</span></p>
+        <h1 id="intro-title">S. Naveen Kumar<span class="hero-period">.</span></h1>
+      </div>
+      <div class="home-copy home-message">
+        <p class="home-deck">I listen to users, simplify messy B2B workflows, and ship products teams adopt on their own—using AI to cut manual work, save costs, and grow revenue.</p>
+        <div class="home-actions">
+          <a class="btn" href="#projects">View featured case study <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="photo"><img src="assets/photo.jpg" alt="Portrait of S. Naveen Kumar"></div>
+    </section>
+
+    <section class="home-section home-milestones" aria-label="Career milestones">
+      <div class="milestone-groups">
+        <div class="milestone-group">
+          <dl>
+            <div><dt>6+</dt><dd>Industries <span>Including US healthcare, fintech and dev tools</span></dd></div>
+            <div><dt>4+</dt><dd>Companies <span>Across AI, SaaS, B2C dev tools, and growth</span></dd></div>
+            <div><dt>18+</dt><dd>Clients <span>Product and operational work</span></dd></div>
+          </dl>
+        </div>
+        <div class="milestone-group">
+          <dl>
+            <div><dt>7+</dt><dd>Products launched <span>0 → 1, from problem framing to first launch</span></dd></div>
+            <div><dt>5+</dt><dd>Products scaled <span>1 → n, beyond first launch</span></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section home-feature" id="projects" aria-labelledby="feature-title">
+      <div>
+        <p class="eyebrow">Featured case study · SupplyCopia SRM</p>
+        <h2 id="feature-title">From 10–14 days to <strong>80–90 minutes.</strong></h2>
+        <p class="home-deck">I led the product work for a self-service supplier onboarding wizard powered by <strong>Agentic AI</strong>. Specialized agents verified documents, ran compliance checks, and assembled a record for buyers to review.</p>
+        <a class="text-link home-cta" href="project.html?id=supplycopia-srm">Read the SRM case study <span aria-hidden="true">→</span></a>
+      </div>
+      <img class="theme-image" src="assets/case-visuals/supplycopia-srm-dark.svg" data-image-dark="assets/case-visuals/supplycopia-srm-dark.svg" data-image-light="assets/case-visuals/supplycopia-srm-light.svg" width="1008" height="560" alt="Supplier documents pass through compliance verification before reaching the buyer.">
+    </section>
+
+    <section class="home-section home-work" aria-label="Selected case studies">
+      <div class="home-work-grid">
+        <article class="home-card">
+          <div>
+            <p class="eyebrow">SupplyCopia</p>
+            <h2>RAG-powered procurement analytics</h2>
+          </div>
+          <p>Helped three US group purchasing organizations identify about <strong>$1.5M</strong> in procurement savings opportunities.</p>
+          <a class="text-link home-cta" href="project.html?id=supplycopia-procurement-analytics">Read the RAG case study&nbsp;<span aria-hidden="true">→</span></a>
+        </article>
+        <article class="home-card">
+          <div>
+            <p class="eyebrow">ToolJet</p>
+            <h2>AI pricing and enterprise licensing</h2>
+          </div>
+          <p>Introduced usage-based AI pricing and contextual upgrade prompts. Paid conversion reached <strong>1.4×</strong> its previous level.</p>
+          <a class="text-link home-cta" href="project.html?id=tooljet-enterprise-pricing">Read the ToolJet case study&nbsp;<span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+      <div class="home-work-actions">
+        <a class="btn alt" href="projects.html">Explore all work <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="home-section" id="about" aria-labelledby="practice-title">
+      <h2 id="practice-title">Product process</h2>
+      <p class="home-deck home-about-intro">I start with the user workflow and the business outcome, then test whether AI or conventional software is the right fit. I make tradeoffs explicit, define how quality and adoption will be measured, and work closely with engineering, design, data, and business partners through launch and iteration.</p>
+      <div class="pm-ai-model home-product-loops">
+        <div class="pm-model">
+          <h3 class="eyebrow" id="traditional-loop">Traditional product loop</h3>
+          <ol class="pm-steps" role="list" aria-labelledby="traditional-loop">
+            <li><b>Build</b></li>
+            <li><span class="loop-arrow" aria-hidden="true">→</span><b>Ship</b></li>
+            <li><span class="loop-arrow" aria-hidden="true">→</span><b>Measure</b></li>
+          </ol>
+        </div>
+        <div class="pm-model ai">
+          <h3 class="eyebrow" id="ai-loop">AI product loop</h3>
+          <ol class="pm-steps" role="list" aria-labelledby="ai-loop">
+            <li><b>Build</b></li>
+            <li><span class="loop-arrow" aria-hidden="true">→</span><b>Evaluate</b></li>
+            <li><span class="loop-arrow" aria-hidden="true">→</span><b>Monitor</b></li>
+            <li><span class="loop-arrow" aria-hidden="true">→</span><b>Improve</b></li>
+          </ol>
+        </div>
+      </div>
+      <div class="practice-grid" id="skills-tools">
+        <article class="practice-card">
+          <h3>Discover</h3>
+          <p>Connect business goals to real user needs, workflows, market context, and evidence.</p>
+          <details>
+            <summary>Skills and tools</summary>
+            <details class="practice-topic">
+              <summary>Problem framing and interviews</summary>
+              <dl>
+                <dt>Skills</dt>
+                <dd>
+                  <ul class="practice-skill-list" role="list">
+                    <li>Discovery and problem framing</li>
+                    <li>User interviews and workflow research</li>
+                  </ul>
+                </dd>
+                <dt>Tools</dt>
+                <dd>
+                  <ul class="practice-tool-list" role="list">
+                    <li>NotebookLM</li>
+                  </ul>
+                </dd>
+              </dl>
+            </details>
+            <details class="practice-topic">
+              <summary>Feedback collection</summary>
+              <dl>
+                <dt>Skills</dt>
+                <dd>
+                  <ul class="practice-skill-list" role="list">
+                    <li>Customer feedback loops</li>
+                  </ul>
+                </dd>
+                <dt>Tools</dt>
+                <dd>
+                  <ul class="practice-tool-list" role="list">
+                    <li>Survicate</li>
+                    <li>Google Forms</li>
+                  </ul>
+                </dd>
+              </dl>
+            </details>
+            <details class="practice-topic">
+              <summary>Roadmaps and prioritization</summary>
+              <dl>
+                <dt>Skills</dt>
+                <dd>
+                  <ul class="practice-skill-list" role="list">
+                    <li>Product strategy and roadmaps</li>
+                    <li>Prioritization and tradeoffs</li>
+                  </ul>
+                </dd>
+              </dl>
+            </details>
+            <details class="practice-topic">
+              <summary>AI opportunity assessment</summary>
+              <dl>
+                <dt>Skills</dt>
+                <dd>
+                  <ul class="practice-skill-list" role="list">
+                    <li>AI opportunity framing and workflow fit</li>
+                  </ul>
+                </dd>
+                <dt>Tools</dt>
+                <dd>
+                  <ul class="practice-tool-list" role="list">
+                    <li>ChatGPT / Codex</li>
+                  </ul>
+                </dd>
+              </dl>
+            </details>
+            <details class="practice-topic">
+              <summary>Web analytics and behavior</summary>
+              <dl>
+                <dt>Skills</dt>
+                <dd>
+                  <ul class="practice-skill-list" role="list">
+                    <li>Web and product analytics</li>
+                  </ul>
+                </dd>
+                <dt>Tools</dt>
+                <dd>
+                  <ul class="practice-tool-list" role="list">
+                    <li>Google Analytics</li>
+                    <li>Google Tag Manager</li>
+                    <li>Microsoft Clarity</li>
+                    <li>Hotjar</li>
+                  </ul>
+                </dd>
+              </dl>
+            </details>
+            <details class="practice-topic">
+              <summary>Product metrics and analysis</summary>
+              <dl>
+                <dt>Skills</dt>
+                <dd>
+                  <ul class="practice-skill-list" role="list">
+                    <li>Product analytics and KPI design</li>
+                  </ul>
+                </dd>
+                <dt>Tools</dt>
+                <dd>
+                  <ul class="practice-tool-list" role="list">
+                    <li>PostHog</li>
+                    <li>Amplitude</li>
+                    <li>Mixpanel</li>
+                    <li>SQL</li>
+                  </ul>
+                </dd>
+              </dl>
+            </details>
+          </details>
+        </article>
+        <article class="practice-card">
+          <h3>Deliver</h3>
+          <p>Turn the opportunity into a usable product, evaluate its quality, and bring teams together to ship it.</p>
+          <details>
+            <summary>Skills and tools</summary>
+            <details class="practice-topic">
+              <summary>Requirements and delivery</summary>
+              <dl>
+                <dt>Skills</dt>
+                <dd>
+                  <ul class="practice-skill-list" role="list">
+                    <li>PRDs and technical requirements</li>
+                    <li>Cross-functional delivery</li>
+                    <li>Technical specifications and developer handoff</li>
+                  </ul>
+                </dd>
+                <dt>Tools</dt>
+                <dd>
+                  <ul class="practice-tool-list" role="list">
+                    <li>Notion</li>
+                    <li>Jira</li>
+                    <li>ClickUp</li>
+                    <li>Microsoft PowerPoint</li>
+                  </ul>
+                </dd>
+              </dl>
+            </details>
+            <details class="practice-topic">
+              <summary>Design and usability</summary>
+              <dl>
+                <dt>Skills</dt>
+                <dd>
+                  <ul class="practice-skill-list" role="list">
+                    <li>Usability testing and prototyping</li>
+                  </ul>
+                </dd>
+                <dt>Tools</dt>
+                <dd>
+                  <ul class="practice-tool-list" role="list">
+                    <li>Figma</li>
+                    <li>FigJam</li>
+                    <li>Balsamiq</li>
+                    <li>Whimsical</li>
+                    <li>XMind</li>
+                    <li>Claude Design</li>
+                  </ul>
+                </dd>
+              </dl>
+            </details>
+            <details class="practice-topic">
+              <summary>Prototype building</summary>
+              <dl>
+                <dt>Tools</dt>
+                <dd>
+                  <ul class="practice-tool-list" role="list">
+                    <li>Lovable.dev</li>
+                    <li>Replit</li>
+                  </ul>
+                </dd>
+              </dl>
+            </details>
+            <details class="practice-topic">
+              <summary>Agent workflows and human review</summary>
+              <dl>
+                <dt>Skills</dt>
+                <dd>
+                  <ul class="practice-skill-list" role="list">
+                    <li>Multi-agent product design</li>
+                    <li>Human review and exception handling</li>
+                  </ul>
+                </dd>
+                <dt>Tools</dt>
+                <dd>
+                  <ul class="practice-tool-list" role="list">
+                    <li>n8n</li>
+                  </ul>
+                </dd>
+              </dl>
+            </details>
+            <details class="practice-topic">
+              <summary>RAG, search, and AI evaluation</summary>
+              <dl>
+                <dt>Skills</dt>
+                <dd>
+                  <ul class="practice-skill-list" role="list">
+                    <li>RAG product design and evaluation</li>
+                    <li>Semantic search and entity resolution</li>
+                    <li>Structured output evaluation</li>
+                    <li>AI quality and adoption metrics</li>
+                  </ul>
+                </dd>
+                <dt>Tools</dt>
+                <dd>
+                  <ul class="practice-tool-list" role="list">
+                    <li>Ragas</li>
+                    <li>TruLens</li>
+                  </ul>
+                </dd>
+              </dl>
+            </details>
+            <details class="practice-topic">
+              <summary>Model and coding tools</summary>
+              <dl>
+                <dt>Tools</dt>
+                <dd>
+                  <ul class="practice-tool-list" role="list">
+                    <li>LM Studio</li>
+                    <li>Gemini</li>
+                    <li>Claude Code</li>
+                    <li>DeepSeek</li>
+                  </ul>
+                </dd>
+              </dl>
+            </details>
+            <details class="practice-topic">
+              <summary>Data pipelines and cloud</summary>
+              <dl>
+                <dt>Skills</dt>
+                <dd>
+                  <ul class="practice-skill-list" role="list">
+                    <li>Data pipeline architecture</li>
+                  </ul>
+                </dd>
+                <dt>Tools</dt>
+                <dd>
+                  <ul class="practice-tool-list" role="list">
+                    <li>Python</li>
+                    <li>dbt</li>
+                    <li>BigQuery</li>
+                    <li>Google Apps Script</li>
+                    <li>Azure</li>
+                  </ul>
+                </dd>
+              </dl>
+            </details>
+            <details class="practice-topic">
+              <summary>Reporting and dashboards</summary>
+              <dl>
+                <dt>Tools</dt>
+                <dd>
+                  <ul class="practice-tool-list" role="list">
+                    <li>Microsoft Excel</li>
+                    <li>Metabase</li>
+                    <li>Looker Studio</li>
+                  </ul>
+                </dd>
+              </dl>
+            </details>
+            <details class="practice-topic">
+              <summary>API integration and QA</summary>
+              <dl>
+                <dt>Skills</dt>
+                <dd>
+                  <ul class="practice-skill-list" role="list">
+                    <li>API validation and integration</li>
+                    <li>Debugging and QA triage</li>
+                  </ul>
+                </dd>
+                <dt>Tools</dt>
+                <dd>
+                  <ul class="practice-tool-list" role="list">
+                    <li>Postman</li>
+                    <li>Browser DevTools</li>
+                  </ul>
+                </dd>
+              </dl>
+            </details>
+            <details class="practice-topic">
+              <summary>Version control</summary>
+              <dl>
+                <dt>Skills</dt>
+                <dd>
+                  <ul class="practice-skill-list" role="list">
+                    <li>Git operations</li>
+                  </ul>
+                </dd>
+                <dt>Tools</dt>
+                <dd>
+                  <ul class="practice-tool-list" role="list">
+                    <li>Git</li>
+                    <li>GitHub</li>
+                  </ul>
+                </dd>
+              </dl>
+            </details>
+          </details>
+        </article>
+        <article class="practice-card">
+          <h3>Distribution</h3>
+          <p>Make the value clear, support launch, and use adoption signals to decide what should improve next and scale faster.</p>
+          <details>
+            <summary>Skills and tools</summary>
+            <details class="practice-topic">
+              <summary>Launch and monetization</summary>
+              <dl>
+                <dt>Skills</dt>
+                <dd>
+                  <ul class="practice-skill-list" role="list">
+                    <li>Go-to-market and monetization</li>
+                    <li>Product-led growth</li>
+                  </ul>
+                </dd>
+              </dl>
+            </details>
+            <details class="practice-topic">
+              <summary>A/B testing</summary>
+              <dl>
+                <dt>Skills</dt>
+                <dd>
+                  <ul class="practice-skill-list" role="list">
+                    <li>A/B tests and experiment design</li>
+                  </ul>
+                </dd>
+                <dt>Tools</dt>
+                <dd>
+                  <ul class="practice-tool-list" role="list">
+                    <li>PostHog</li>
+                    <li>VWO</li>
+                  </ul>
+                </dd>
+              </dl>
+            </details>
+            <details class="practice-topic">
+              <summary>Funnels, cohorts, and KPIs</summary>
+              <dl>
+                <dt>Skills</dt>
+                <dd>
+                  <ul class="practice-skill-list" role="list">
+                    <li>Funnel and cohort analysis</li>
+                    <li>Product analytics and KPI design</li>
+                  </ul>
+                </dd>
+                <dt>Tools</dt>
+                <dd>
+                  <ul class="practice-tool-list" role="list">
+                    <li>Mixpanel</li>
+                    <li>Amplitude</li>
+                  </ul>
+                </dd>
+              </dl>
+            </details>
+            <details class="practice-topic">
+              <summary>Web measurement and tracking</summary>
+              <dl>
+                <dt>Tools</dt>
+                <dd>
+                  <ul class="practice-tool-list" role="list">
+                    <li>Google Analytics</li>
+                    <li>Google Tag Manager</li>
+                  </ul>
+                </dd>
+              </dl>
+            </details>
+            <details class="practice-topic">
+              <summary>Outcome reporting</summary>
+              <dl>
+                <dt>Skills</dt>
+                <dd>
+                  <ul class="practice-skill-list" role="list">
+                    <li>Portfolio and outcome metrics</li>
+                  </ul>
+                </dd>
+                <dt>Tools</dt>
+                <dd>
+                  <ul class="practice-tool-list" role="list">
+                    <li>Looker Studio</li>
+                    <li>Metabase</li>
+                    <li>Microsoft Excel</li>
+                  </ul>
+                </dd>
+              </dl>
+            </details>
+            <details class="practice-topic">
+              <summary>Customer feedback and behavior</summary>
+              <dl>
+                <dt>Skills</dt>
+                <dd>
+                  <ul class="practice-skill-list" role="list">
+                    <li>Customer feedback loops</li>
+                  </ul>
+                </dd>
+                <dt>Tools</dt>
+                <dd>
+                  <ul class="practice-tool-list" role="list">
+                    <li>Survicate</li>
+                    <li>Google Forms</li>
+                    <li>Microsoft Clarity</li>
+                    <li>Hotjar</li>
+                  </ul>
+                </dd>
+              </dl>
+            </details>
+          </details>
+        </article>
+      </div>
+      <div class="home-learning-loop">
+        <svg class="learning-loop-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M20 11a8 8 0 0 0-13.7-5.7L4 7.5m0-4v4h4"/>
+          <path d="M4 13a8 8 0 0 0 13.7 5.7l2.3-2.2m0 4v-4h-4"/>
+        </svg>
+        <p><strong>It’s a learning loop.</strong> What distribution reveals feeds the next discovery cycle. <strong>The same flow works for products with or without AI.</strong></p>
+      </div>
+    </section>
+</template>
+<script src="data.js"></script>
+<script src="site/shared.js"></script>
+<script src="app.js"></script></body></html>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1008" height="560" viewBox="0 0 1008 560" role="img" aria-labelledby="subject">
+  <title id="subject">A journal leads to a regular practice and personal growth.</title>
+  <defs>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" viewBox="0 0 6 6">
+      <path d="m1 1 4 2-4 2" fill="none" stroke="#a58bea" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1008" height="560" fill="#151719"/>
+  <rect x="82" y="92" width="844" height="376" rx="52" fill="#2d263a" fill-opacity=".42"/>
+  <circle cx="504" cy="236" r="125" fill="none" stroke="#594b78" stroke-width="2" stroke-dasharray="4 9"/>
+  <g fill="none" stroke="#a58bea" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arrow)">
+    <path d="M282 284 C340.5 284 340.5 236 399 236"/>
+    <path d="M606 236 C664.5 236 664.5 284 723 284"/>
+  </g>
+  <g transform="translate(208 284)">
+    <rect x="-64" y="-64" width="128" height="128" rx="26" fill="#202326" stroke="#594b78" stroke-width="2"/>
+    <g transform="translate(-35.519999999999996 -35.519999999999996) scale(1.48)" fill="none" stroke="#eee9df" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="6" width="29" height="36" rx="4"/><path d="M17 6v36M7 14h7m-7 9h7m-7 10h7m9-16h10m-10 7h8"/></g>
+  </g>
+  <g transform="translate(504 236)">
+    <rect x="-92" y="-92" width="184" height="184" rx="34" fill="#2d263a" stroke="#a58bea" stroke-width="3"/>
+    <g transform="translate(-50.88 -50.88) scale(2.12)" fill="none" stroke="#a58bea" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="10" width="34" height="32" rx="4"/><path d="M7 19h34M15 6v8m18-8v8M15 30l6 6 12-12"/></g>
+  </g>
+  <g transform="translate(800 284)">
+    <rect x="-64" y="-64" width="128" height="128" rx="26" fill="#202326" stroke="#594b78" stroke-width="2"/>
+    <g transform="translate(-35.519999999999996 -35.519999999999996) scale(1.48)" fill="none" stroke="#eee9df" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"><path d="M24 40V24m0 2c-9 1-15-5-15-13 8 0 15 5 15 13Zm0 0c0-9 6-15 15-16 0 9-6 16-15 16ZM14 40h20"/></g>
+  </g>
+</svg>

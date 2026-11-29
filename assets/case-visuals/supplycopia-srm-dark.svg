@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1008" height="560" viewBox="0 0 1008 560" role="img" aria-labelledby="subject">
+  <title id="subject">Supplier documents pass through compliance verification before reaching the buyer.</title>
+  <defs>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" viewBox="0 0 6 6">
+      <path d="m1 1 4 2-4 2" fill="none" stroke="#a58bea" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1008" height="560" fill="#151719"/>
+  <rect x="82" y="92" width="844" height="376" rx="52" fill="#2d263a" fill-opacity=".42"/>
+  <circle cx="504" cy="280" r="125" fill="none" stroke="#594b78" stroke-width="2" stroke-dasharray="4 9"/>
+  <g fill="none" stroke="#a58bea" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arrow)">
+    <path d="M282 280 C340.5 280 340.5 280 399 280"/>
+    <path d="M606 280 C664.5 280 664.5 280 723 280"/>
+  </g>
+  <g transform="translate(208 280)">
+    <rect x="-64" y="-64" width="128" height="128" rx="26" fill="#202326" stroke="#594b78" stroke-width="2"/>
+    <g transform="translate(-35.519999999999996 -35.519999999999996) scale(1.48)" fill="none" stroke="#eee9df" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 7h15l8 8v26H14z M29 7v9h8 M20 23h11m-11 6h11m-11 6h7"/></g>
+  </g>
+  <g transform="translate(504 280)">
+    <rect x="-92" y="-92" width="184" height="184" rx="34" fill="#2d263a" stroke="#a58bea" stroke-width="3"/>
+    <g transform="translate(-50.88 -50.88) scale(2.12)" fill="none" stroke="#a58bea" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6c5 4 10 5 15 6v12c0 9-7 15-15 19-8-4-15-10-15-19V12c5-1 10-2 15-6Z M16 24l5 5 10-11"/></g>
+  </g>
+  <g transform="translate(800 280)">
+    <rect x="-64" y="-64" width="128" height="128" rx="26" fill="#202326" stroke="#594b78" stroke-width="2"/>
+    <g transform="translate(-35.519999999999996 -35.519999999999996) scale(1.48)" fill="none" stroke="#eee9df" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="9" width="36" height="30" rx="4"/><circle cx="17" cy="21" r="4"/><path d="M11 32c0-4 2-6 6-6s6 2 6 6m5-13h8m-8 6h8m-8 6h5"/></g>
+  </g>
+</svg>

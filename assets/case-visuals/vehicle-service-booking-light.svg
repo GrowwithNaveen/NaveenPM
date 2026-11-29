@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1008" height="560" viewBox="0 0 1008 560" role="img" aria-labelledby="subject">
+  <title id="subject">A vehicle owner books a time for service at a workshop.</title>
+  <defs>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" viewBox="0 0 6 6">
+      <path d="m1 1 4 2-4 2" fill="none" stroke="#6d55c8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1008" height="560" fill="#f7f6f2"/>
+  <rect x="82" y="92" width="844" height="376" rx="52" fill="#f0ecfa" fill-opacity=".42"/>
+  <circle cx="504" cy="260" r="125" fill="none" stroke="#d8cef3" stroke-width="2" stroke-dasharray="4 9"/>
+  <g fill="none" stroke="#6d55c8" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arrow)">
+    <path d="M282 310 C340.5 310 340.5 260 399 260"/>
+    <path d="M606 260 C664.5 260 664.5 310 723 310"/>
+  </g>
+  <g transform="translate(208 310)">
+    <rect x="-64" y="-64" width="128" height="128" rx="26" fill="#fff" stroke="#d8cef3" stroke-width="2"/>
+    <g transform="translate(-35.519999999999996 -35.519999999999996) scale(1.48)" fill="none" stroke="#17232d" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"><path d="m7 28 4-11a3 3 0 0 1 3-2h19a3 3 0 0 1 3 2l5 11M7 36H5v-9l5-3h28l5 3v9h-3m-25 0h18m-20-6h3m16 0h3"/><circle cx="12" cy="36" r="3"/><circle cx="36" cy="36" r="3"/></g>
+  </g>
+  <g transform="translate(504 260)">
+    <rect x="-92" y="-92" width="184" height="184" rx="34" fill="#f0ecfa" stroke="#6d55c8" stroke-width="3"/>
+    <g transform="translate(-50.88 -50.88) scale(2.12)" fill="none" stroke="#6d55c8" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="10" width="34" height="32" rx="4"/><path d="M7 19h34M15 6v8m18-8v8M15 26h3m6 0h3m6 0h2m-20 8h3m6 0h3m6 0h2"/></g>
+  </g>
+  <g transform="translate(800 310)">
+    <rect x="-64" y="-64" width="128" height="128" rx="26" fill="#fff" stroke="#d8cef3" stroke-width="2"/>
+    <g transform="translate(-35.519999999999996 -35.519999999999996) scale(1.48)" fill="none" stroke="#17232d" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"><path d="M28 10a10 10 0 0 0-12 12L7 31a6 6 0 0 0 9 9l9-9a10 10 0 0 0 13-12l-7 6-6-6 5-8-2-1Z M12 35h.01"/></g>
+  </g>
+</svg>

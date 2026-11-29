@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1008" height="560" viewBox="0 0 1008 560" role="img" aria-labelledby="subject">
+  <title id="subject">A used book is listed, exchanged, and read by a new owner.</title>
+  <defs>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" viewBox="0 0 6 6">
+      <path d="m1 1 4 2-4 2" fill="none" stroke="#6d55c8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1008" height="560" fill="#f7f6f2"/>
+  <rect x="82" y="92" width="844" height="376" rx="52" fill="#f0ecfa" fill-opacity=".42"/>
+  <circle cx="504" cy="280" r="125" fill="none" stroke="#d8cef3" stroke-width="2" stroke-dasharray="4 9"/>
+  <g fill="none" stroke="#6d55c8" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arrow)">
+    <path d="M282 280 C340.5 280 340.5 280 399 280"/>
+    <path d="M606 280 C664.5 280 664.5 280 723 280"/>
+  </g>
+  <g transform="translate(208 280)">
+    <rect x="-64" y="-64" width="128" height="128" rx="26" fill="#fff" stroke="#d8cef3" stroke-width="2"/>
+    <g transform="translate(-35.519999999999996 -35.519999999999996) scale(1.48)" fill="none" stroke="#17232d" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="9" width="9" height="32" rx="2"/><rect x="16" y="9" width="9" height="32" rx="2"/><path d="m26 12 8-3 9 29-8 3-9-29ZM7 16h9m0 18h9"/></g>
+  </g>
+  <g transform="translate(504 280)">
+    <rect x="-92" y="-92" width="184" height="184" rx="34" fill="#f0ecfa" stroke="#6d55c8" stroke-width="3"/>
+    <g transform="translate(-50.88 -50.88) scale(2.12)" fill="none" stroke="#6d55c8" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"><path d="M7 16h32m-9-8 9 8-9 8M41 32H9m9-8-9 8 9 8"/></g>
+  </g>
+  <g transform="translate(800 280)">
+    <rect x="-64" y="-64" width="128" height="128" rx="26" fill="#fff" stroke="#d8cef3" stroke-width="2"/>
+    <g transform="translate(-35.519999999999996 -35.519999999999996) scale(1.48)" fill="none" stroke="#17232d" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"><path d="M24 15c-5-5-11-7-19-6v27c8-1 14 1 19 5 5-4 11-6 19-5V9c-8-1-14 1-19 6Zm0 0v26"/></g>
+  </g>
+</svg>

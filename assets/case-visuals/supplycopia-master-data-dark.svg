@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1008" height="560" viewBox="0 0 1008 560" role="img" aria-labelledby="subject">
+  <title id="subject">Source catalogs feed a unified database and produce a searchable product record.</title>
+  <defs>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" viewBox="0 0 6 6">
+      <path d="m1 1 4 2-4 2" fill="none" stroke="#a58bea" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1008" height="560" fill="#151719"/>
+  <rect x="82" y="92" width="844" height="376" rx="52" fill="#2d263a" fill-opacity=".42"/>
+  <circle cx="504" cy="246" r="125" fill="none" stroke="#594b78" stroke-width="2" stroke-dasharray="4 9"/>
+  <g fill="none" stroke="#a58bea" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arrow)">
+    <path d="M282 318 C340.5 318 340.5 246 399 246"/>
+    <path d="M606 246 C664.5 246 664.5 286 723 286"/>
+  </g>
+  <g transform="translate(208 318)">
+    <rect x="-64" y="-64" width="128" height="128" rx="26" fill="#202326" stroke="#594b78" stroke-width="2"/>
+    <g transform="translate(-35.519999999999996 -35.519999999999996) scale(1.48)" fill="none" stroke="#eee9df" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"><path d="m24 6 19 10-19 10L5 16 24 6Zm-18 18 18 9 18-9M6 32l18 9 18-9"/></g>
+  </g>
+  <g transform="translate(504 246)">
+    <rect x="-92" y="-92" width="184" height="184" rx="34" fill="#2d263a" stroke="#a58bea" stroke-width="3"/>
+    <g transform="translate(-50.88 -50.88) scale(2.12)" fill="none" stroke="#a58bea" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="24" cy="12" rx="15" ry="6"/><path d="M9 12v23c0 3 7 6 15 6s15-3 15-6V12M9 23c0 3 7 6 15 6s15-3 15-6"/></g>
+  </g>
+  <g transform="translate(800 286)">
+    <rect x="-64" y="-64" width="128" height="128" rx="26" fill="#202326" stroke="#594b78" stroke-width="2"/>
+    <g transform="translate(-35.519999999999996 -35.519999999999996) scale(1.48)" fill="none" stroke="#eee9df" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="32" height="32" rx="4"/><path d="M8 17h32m-20 0v23m6-16h8m-8 7h8"/></g>
+  </g>
+</svg>

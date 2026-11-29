@@ -2,6 +2,9 @@
 .DS_Store
 Thumbs.db
 
+# Local v1 backup
+/archive v1/
+
 # Vercel local project metadata
 .vercel/
 
