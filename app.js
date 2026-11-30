@@ -17,11 +17,10 @@ const currentPageUrl = page + ".html";
 const pageTitle = page === "home" ? "Home" : [...mainLinks, ...personalLinks].find(([, url]) => url === currentPageUrl)?.[0];
 if (pageTitle) document.title = "Naveen - " + pageTitle;
 
-const brandLink = `<a class="logo" href="index.html" aria-label="Home">
+const brandMark = `
   <svg aria-hidden="true" focusable="false" width="30" height="30" viewBox="0 0 32 32">
     <path fill="currentColor" d="M4 8.5 15 15V2L28 9.5v14L17 17v13L4 22.5Z"/>
-  </svg>
-</a>`;
+  </svg>`;
 
 const contactPanel = `
 <section class="home-section home-split home-contact" id="contact" aria-labelledby="contact-title">
@@ -41,7 +40,10 @@ $("#app").innerHTML = `
   <a class="btn site-skip" href="#main-content">Skip to content</a>
   <header>
     <div class="w">
-      ${brandLink}
+      <a class="logo header-brand" href="index.html" aria-label="Naveen, Home">
+        ${brandMark}
+        <span>Naveen</span>
+      </a>
       <button class="bt" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav id="nav">
         ${mainLinks.map(([label, url]) => {
@@ -65,7 +67,7 @@ $("#app").innerHTML = `
   </header>
   <main id="main-content" class="w" tabindex="-1">${content}${contactPanel}</main>
   <footer>
-    <div class="w">${brandLink}<p>© 2026 Imagined by me. Built by Codex. Sprinkled with 💜.</p><a class="btn alt" href="#top">Back to top ↑</a></div>
+    <div class="w"><a class="logo" href="index.html" aria-label="Home">${brandMark}</a><p>© 2026 Imagined by me. Built by Codex. Sprinkled with 💜.</p><a class="btn alt" href="#top">Back to top ↑</a></div>
   </footer>`;
 
 const menuButton = $(".bt");
@@ -74,6 +76,12 @@ menuButton.addEventListener("click", () => {
   menuButton.setAttribute("aria-expanded", String(open));
 });
 if (page === "project") initProjectPage();
+if (page === "home") {
+  const portrait = $(".portrait-button");
+  const dialog = $("#portrait-dialog");
+  dialog.append($(".portrait-diagram", portrait).cloneNode(true));
+  portrait.addEventListener("click", () => dialog.showModal());
+}
 
 document.addEventListener("click", event => {
   for (const menu of $$("nav details[open]")) {

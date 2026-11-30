@@ -9,63 +9,87 @@
 <template id="home-content">
     <section class="home-hero" aria-labelledby="intro-title">
       <div class="home-copy home-identity">
-        <p class="eyebrow home-role"><span>AI Product Manager · Product-led growth</span><span class="hero-years">7+ yrs experience</span></p>
+        <p class="home-greeting"><span aria-hidden="true">👋</span>Hi I am,</p>
         <h1 id="intro-title">S. Naveen Kumar<span class="hero-period">.</span></h1>
       </div>
       <div class="home-copy home-message">
-        <p class="home-deck">I listen to users, simplify messy B2B workflows, and ship products teams adopt on their own—using AI to cut manual work, save costs, and grow revenue.</p>
+        <p class="home-deck">Dev turned AI product manager with 7+ years of hands-on experience <span class="home-deck-finish"><strong class="home-deck-highlight">building and growing</strong> user-centric products.</span></p>
         <div class="home-actions">
           <a class="btn" href="#projects">View featured case study <span aria-hidden="true">↓</span></a>
         </div>
       </div>
-      <div class="photo"><img src="assets/photo.jpg" alt="Portrait of S. Naveen Kumar"></div>
+      <button class="photo portrait-button" type="button" aria-label="View the profitable AI diagram" aria-haspopup="dialog" aria-controls="portrait-dialog">
+        <span class="portrait-flip">
+          <img class="portrait-front" src="assets/photo.jpg" alt="Portrait of S. Naveen Kumar">
+          <span class="portrait-back" aria-hidden="true">
+            <svg class="portrait-diagram" viewBox="0 0 260 210" role="img" aria-label="Profitable AI is the overlap between what AI can do and what your business needs. AI alone can be fun but offer no value. Some business needs can be met without AI.">
+              <circle class="diagram-circle" cx="91" cy="82" r="74"/>
+              <circle class="diagram-circle" cx="169" cy="82" r="74"/>
+              <path class="diagram-overlap" d="M130 19.13A74 74 0 0 1 130 144.87 74 74 0 0 1 130 19.13Z"/>
+              <g text-anchor="middle">
+                <text x="55" y="79">What AI<tspan x="55" dy="15">can do</tspan></text>
+                <text class="diagram-result" x="130" y="79">Profitable<tspan x="130" dy="16">AI</tspan></text>
+                <text x="205" y="71">What your<tspan x="205" dy="15">business</tspan><tspan x="205" dy="15">needs</tspan></text>
+                <path class="diagram-arrows" d="m61 166-8-37m-4 7 4-7 7 4m139 33 8-37m-7 4 7-4 4 7"/>
+                <text class="diagram-note" x="65" y="185">Fun, but<tspan x="65" dy="15">no value</tspan></text>
+                <text class="diagram-note" x="195" y="185">Value, but<tspan x="195" dy="15">not with AI</tspan></text>
+              </g>
+            </svg>
+          </span>
+        </span>
+      </button>
     </section>
+
+    <dialog class="portrait-dialog" id="portrait-dialog" aria-label="Profitable AI diagram">
+      <form method="dialog">
+        <button class="portrait-dialog-close" type="submit" aria-label="Close diagram" autofocus>
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path d="m5 5 10 10M15 5 5 15"/>
+          </svg>
+        </button>
+      </form>
+    </dialog>
 
     <section class="home-section home-milestones" aria-label="Career milestones">
-      <div class="milestone-groups">
-        <div class="milestone-group">
-          <dl>
-            <div><dt>6+</dt><dd>Industries <span>Including US healthcare, fintech and dev tools</span></dd></div>
-            <div><dt>4+</dt><dd>Companies <span>Across AI, SaaS, B2C dev tools, and growth</span></dd></div>
-            <div><dt>18+</dt><dd>Clients <span>Product and operational work</span></dd></div>
-          </dl>
-        </div>
-        <div class="milestone-group">
-          <dl>
-            <div><dt>7+</dt><dd>Products launched <span>0 → 1, from problem framing to first launch</span></dd></div>
-            <div><dt>5+</dt><dd>Products scaled <span>1 → n, beyond first launch</span></dd></div>
-          </dl>
-        </div>
-      </div>
+      <dl class="milestone-grid">
+        <div><dt>6+</dt><dd>Industries <span>Including US healthcare, fintech and dev tools</span></dd></div>
+        <div><dt>18+</dt><dd>Clients <span>Product and operational work</span></dd></div>
+        <div><dt>7+</dt><dd>Products launched <span>0 → 1, from problem framing to first launch</span></dd></div>
+        <div><dt>5+</dt><dd>Products scaled <span>1 → n, beyond first launch</span></dd></div>
+      </dl>
     </section>
 
-    <section class="home-section home-feature" id="projects" aria-labelledby="feature-title">
+    <section class="home-section home-feature home-case-study" id="projects" aria-labelledby="feature-title">
       <div>
         <p class="eyebrow">Featured case study · SupplyCopia SRM</p>
-        <h2 id="feature-title">From 10–14 days to <strong>80–90 minutes.</strong></h2>
-        <p class="home-deck">I led the product work for a self-service supplier onboarding wizard powered by <strong>Agentic AI</strong>. Specialized agents verified documents, ran compliance checks, and assembled a record for buyers to review.</p>
-        <a class="text-link home-cta" href="project.html?id=supplycopia-srm">Read the SRM case study <span aria-hidden="true">→</span></a>
+        <h2 id="feature-title"><a class="home-case-study-link" href="project.html?id=supplycopia-srm">Agentic AI for supplier relationship management</a></h2>
+        <p class="home-deck">I led the product work on a self-service wizard that used agentic AI to cut supplier onboarding time from <strong>10–14 days to 80–90 minutes</strong>.</p>
+        <span class="text-link home-cta" aria-hidden="true">Read the SRM case study <span>→</span></span>
       </div>
       <img class="theme-image" src="assets/case-visuals/supplycopia-srm-dark.svg" data-image-dark="assets/case-visuals/supplycopia-srm-dark.svg" data-image-light="assets/case-visuals/supplycopia-srm-light.svg" width="1008" height="560" alt="Supplier documents pass through compliance verification before reaching the buyer.">
     </section>
 
     <section class="home-section home-work" aria-label="Selected case studies">
       <div class="home-work-grid">
-        <article class="home-card">
+        <article class="home-card home-case-study">
           <div>
             <p class="eyebrow">SupplyCopia</p>
-            <h2>RAG-powered procurement analytics</h2>
+            <h2><a class="home-case-study-link" href="project.html?id=supplycopia-procurement-analytics">RAG-powered procurement analytics</a></h2>
           </div>
-          <p>Helped three US group purchasing organizations identify about <strong>$1.5M</strong> in procurement savings opportunities.</p>
-          <a class="text-link home-cta" href="project.html?id=supplycopia-procurement-analytics">Read the RAG case study&nbsp;<span aria-hidden="true">→</span></a>
+          <div class="home-card-summary">
+            <p>Helped three US group purchasing organizations identify about <strong>$1.5M</strong> in procurement savings opportunities.</p>
+            <span class="text-link home-cta" aria-hidden="true">Read the RAG case study <span>→</span></span>
+          </div>
         </article>
-        <article class="home-card">
+        <article class="home-card home-case-study">
           <div>
             <p class="eyebrow">ToolJet</p>
-            <h2>AI pricing and enterprise licensing</h2>
+            <h2><a class="home-case-study-link" href="project.html?id=tooljet-enterprise-pricing">AI pricing and enterprise licensing</a></h2>
           </div>
-          <p>Introduced usage-based AI pricing and contextual upgrade prompts. Paid conversion reached <strong>1.4×</strong> its previous level.</p>
-          <a class="text-link home-cta" href="project.html?id=tooljet-enterprise-pricing">Read the ToolJet case study&nbsp;<span aria-hidden="true">→</span></a>
+          <div class="home-card-summary">
+            <p>Introduced usage-based AI pricing and contextual upgrade prompts. Paid conversion reached <strong>1.4×</strong> its previous level.</p>
+            <span class="text-link home-cta" aria-hidden="true">Read the ToolJet case study <span>→</span></span>
+          </div>
         </article>
       </div>
       <div class="home-work-actions">
