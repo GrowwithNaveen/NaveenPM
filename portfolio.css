@@ -486,16 +486,19 @@ main.w .home-hero, main.w .home-section { margin-block: 0; }
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(20px, 3vw, 36px);
-  align-items: start;
   margin-top: clamp(30px, 4vw, 48px);
 }
 .practice-card {
   display: grid;
-  grid-template-rows: auto 1fr auto;
   gap: 8px;
-  min-height: 180px;
   padding-block-start: 18px;
   border-top: 1px solid var(--line);
+}
+@media (width > 760px) {
+  @supports (grid-template-rows: subgrid) {
+    .practice-grid { row-gap: 8px; }
+    .practice-card { grid-row: span 3; grid-template-rows: subgrid; }
+  }
 }
 .practice-card h3 { font-size: 1.4rem; }
 .practice-card > details { margin-top: 4px; }
@@ -591,7 +594,6 @@ main.w .home-hero, main.w .home-section { margin-block: 0; }
     border-inline-start: 0;
     border-block-start: 1px solid var(--line);
   }
-  .practice-card { min-height: 0; }
 }
 @media (max-width: 620px) {
   .home-hero {
